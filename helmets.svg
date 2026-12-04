@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+<title id="title">Two futuristic helmets</title><desc id="desc">Original neon illustration of two anonymous robotic helmets, one gold and one silver.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".35" stop-color="#d9a947"/><stop offset="1" stop-color="#5c3c16"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".4" stop-color="#8c9ba8"/><stop offset="1" stop-color="#293642"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<ellipse cx="385" cy="455" rx="285" ry="25" fill="#72e5e5" opacity=".16" filter="url(#glow)"/>
+<g transform="translate(55 55)">
+ <path d="M30 250Q28 75 190 45Q360 30 378 205L365 335Q345 390 205 400Q65 390 42 330Z" fill="#d9a947" opacity=".18" filter="url(#glow)"/>
+ <path d="M45 250Q40 95 195 60Q340 50 360 205L350 320Q330 375 205 382Q75 375 55 320Z" fill="url(#gold)" stroke="#f4d58b" stroke-width="5"/>
+ <path d="M75 225Q90 105 200 95Q315 90 330 220L315 275Q210 310 90 275Z" fill="#101820" stroke="#f8d98d" stroke-width="4"/>
+ <path d="M92 240Q200 258 314 240" fill="none" stroke="#f4c76b" stroke-width="4"/>
+ <path d="M110 302Q205 330 300 302" fill="none" stroke="#5b3e1d" stroke-width="8"/>
+</g>
+<g transform="translate(340 55)">
+ <path d="M30 250Q28 75 190 45Q360 30 378 205L365 335Q345 390 205 400Q65 390 42 330Z" fill="#72e5e5" opacity=".18" filter="url(#glow)"/>
+ <path d="M45 250Q40 95 195 60Q340 50 360 205L350 320Q330 375 205 382Q75 375 55 320Z" fill="url(#silver)" stroke="#dceaf2" stroke-width="5"/>
+ <path d="M75 225Q90 105 200 95Q315 90 330 220L315 275Q210 310 90 275Z" fill="#101820" stroke="#c5e6ee" stroke-width="4"/>
+ <path d="M92 240Q200 258 314 240" fill="none" stroke="#72e5e5" stroke-width="4"/>
+ <path d="M110 302Q205 330 300 302" fill="none" stroke="#344b58" stroke-width="8"/>
+</g>
+<path d="M100 465H660" stroke="#72e5e5" opacity=".4"/>
+<text x="380" y="500" text-anchor="middle" fill="#a3a7b0" font-family="Arial,sans-serif" font-size="12" letter-spacing="7">TWO MACHINES · ONE LEGACY</text>
+</svg>
